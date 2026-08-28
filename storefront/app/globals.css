@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+body {
+  background: #F7F7F5;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 30s linear infinite;
+}
+
+.site-background {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  background: #f7f7f5;
+}
+
+.site-background::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -3;
+
+  background-image: url("/mountains.png");
+  background-position: center bottom;
+  background-size: cover;
+  background-repeat: no-repeat;
+
+  opacity: 0.045;
+}
+
+.site-background::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+
+  background:
+    radial-gradient(
+      circle at 50% 20%,
+      rgba(255, 255, 255, 0.8),
+      transparent 55%
+    );
+
+  pointer-events: none;
+}

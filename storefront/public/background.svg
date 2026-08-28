@@ -1,0 +1,52 @@
+<svg width="1920" height="700" viewBox="0 0 1920 700" xmlns="http://www.w3.org/2000/svg">
+  <!-- Back mountains -->
+  <path d="M0 500
+       L180 350
+       L300 440
+       L470 260
+       L620 400
+       L780 220
+       L940 390
+       L1110 250
+       L1270 420
+       L1450 280
+       L1600 390
+       L1770 240
+       L1920 370
+       V700
+       H0
+       Z" fill="#dfe2dc"></path>
+
+  <!-- Front mountains -->
+  <path d="M0 560
+       L220 400
+       L380 500
+       L560 330
+       L720 470
+       L900 300
+       L1080 470
+       L1260 350
+       L1430 500
+       L1600 360
+       L1780 480
+       L1920 400
+       V700
+       H0
+       Z" fill="#cdd2ca"></path>
+
+  <!-- Forest -->
+  <g fill="#b9c0b6">
+    <path d="M120 570 L150 480 L180 570 Z"></path>
+    <path d="M160 570 L195 460 L230 570 Z"></path>
+    <path d="M240 570 L275 450 L310 570 Z"></path>
+    <path d="M330 570 L365 470 L400 570 Z"></path>
+
+    <path d="M1450 580 L1485 450 L1520 580 Z"></path>
+    <path d="M1510 580 L1545 430 L1580 580 Z"></path>
+    <path d="M1590 580 L1625 460 L1660 580 Z"></path>
+    <path d="M1680 580 L1715 440 L1750 580 Z"></path>
+
+    <path d="M1770 580 L1805 460 L1840 580 Z"></path>
+    <path d="M1840 580 L1875 430 L1910 580 Z"></path>
+  </g>
+</svg>
